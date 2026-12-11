@@ -78,7 +78,7 @@ export default (cfg) => {
         },
         {
           q: 'What happens if I delete my account?',
-          a: `<p>Your account, email address and sign-in provider ID are deleted on our server. An anonymous count of teardowns started on your device stays, with the link to your account removed, so a new account does not reset the free limit. Projects on the phone stay where they are. See <a href="../account-deletion/">Delete account</a>.</p>`,
+          a: `<p>Your account, email address and sign-in provider ID are deleted on our server. If you use another little help labs app with the same sign-in, the shared sign-in record stays for that app. An anonymous count of teardowns started on your device stays, with the link to your account removed, so a new account does not reset the free limit. Projects on the phone stay where they are. See <a href="../account-deletion/">Delete account</a>.</p>`,
         },
         {
           q: 'How many free teardowns do I get?',
@@ -136,7 +136,7 @@ export default (cfg) => {
         },
         {
           h: 'Account and free teardowns',
-          body: `<p>An account is required to use the app. After the introduction screens, you sign in for free with email, Google or Apple; your first sign-in creates the account. Each account gets ${cfg.quota.total} free teardowns. To count them, the app sends a random installation ID, a random project ID and your account ID to our server when you start a new teardown. Email sign-in uses a one-time code and link, without a password; the sign-in emails are sent through Gmail SMTP (Google). With Google or Apple sign-in, the provider confirms your identity; we do not receive your Google or Apple password.</p>
+          body: `<p>An account is required to use the app. After the introduction screens, you sign in for free with email, Google or Apple; your first sign-in creates the account. Each account gets ${cfg.quota.total} free teardowns. To count them, the app sends a random installation ID, a random project ID and your account ID to our server when you start a new teardown. Email sign-in uses a one-time code and link, without a password; the sign-in emails are sent through Gmail SMTP (Google). Sign-in is shared with other little help labs apps (PaperPing), but each app keeps its own data, and sign-in code emails come from “little help labs”. With Google or Apple sign-in, the provider confirms your identity; we do not receive your Google or Apple password.</p>
 <p>We store only: your email address (with Apple it may be a private relay address) and the sign-in provider’s user ID, used only to run your account and count your free teardowns; and, for each project you start, a random project ID and a random installation ID, plus your account ID — never the project name, photos, notes or audio. If you sign in with Apple, we keep Apple’s refresh token only to revoke it when you delete the account. This data is stored at Supabase, which processes it on our behalf (data processor). Legal basis: providing the service you asked for (GDPR Art. 6(1)(b)).</p>`,
         },
         {
@@ -154,7 +154,7 @@ export default (cfg) => {
         },
         {
           h: 'Retention and deletion',
-          body: `<p>Account data is kept while the account exists. Raw usage events: ${cfg.analyticsRawRetentionDays} days. Technical accounting for reassembly hints: up to 400 days. Feedback: as long as needed to handle it, at most 2 years. You can delete your account in the app (Settings → Account → Delete account) or <a href="../account-deletion/">by email</a>. Deleting the account removes the account, your email address, the sign-in provider ID and the stored Apple token, after access is revoked with Apple. The link between your account and the teardowns you started is removed; an anonymous count of teardowns started on the device (the random installation ID and random project IDs) is kept, so the free limit cannot be reset by creating a new account. Anonymous statistics are not deleted with the account; they contain no account ID, and once the account link is removed they can no longer be connected to the account through the free-teardown records. Backups at our providers may keep data for a limited time.</p>`,
+          body: `<p>Account data is kept while the account exists. Raw usage events: ${cfg.analyticsRawRetentionDays} days. Technical accounting for reassembly hints: up to 400 days. Feedback: as long as needed to handle it, at most 2 years. You can delete your account in the app (Settings → Account → Delete account) or <a href="../account-deletion/">by email</a>. Deleting the account removes the account, your email address, the sign-in provider ID and the stored Apple token, after access is revoked with Apple. If you use another little help labs app with the same sign-in, the shared sign-in record (email address or Apple / Google ID) stays for that app. The link between your account and the teardowns you started is removed; an anonymous count of teardowns started on the device (the random installation ID and random project IDs) is kept, so the free limit cannot be reset by creating a new account. Anonymous statistics are not deleted with the account; they contain no account ID, and once the account link is removed they can no longer be connected to the account through the free-teardown records. Backups at our providers may keep data for a limited time.</p>`,
         },
         {
           h: 'Your rights',
@@ -190,7 +190,7 @@ export default (cfg) => {
         },
         {
           h: 'What is deleted',
-          body: `<ul><li>Your account.</li><li>Your email address.</li><li>The user ID from your sign-in provider (email, Google or Apple).</li><li>The stored Sign in with Apple token, after access is revoked with Apple.</li><li>The link between your account and the teardowns you started.</li></ul>`,
+          body: `<ul><li>Your account.</li><li>Your email address.</li><li>The user ID from your sign-in provider (email, Google or Apple).</li><li>The stored Sign in with Apple token, after access is revoked with Apple.</li><li>The link between your account and the teardowns you started.</li></ul><p>If you use another little help labs app with the same sign-in, the shared sign-in record (email or Apple / Google ID) stays for that app. Everything Reverse Steps keeps about you is deleted and Sign in with Apple access for Reverse Steps is revoked.</p>`,
         },
         {
           h: 'What stays',
