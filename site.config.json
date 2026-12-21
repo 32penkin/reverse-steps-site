@@ -1,7 +1,7 @@
 {
-  "_help": "Facts the pages depend on. Change here, run `node build.mjs`, commit public/. null = not decided / not available yet; the pages then use neutral wording and disabled buttons. playTesting: set to https://play.google.com/apps/testing/com.reversesteps.app once A7 has the Play closed test running; testflight: the public TestFlight link.",
+  "_help": "Facts the pages depend on. Change here, run `node build.mjs`, commit public/. null = not decided / not available yet; the pages then use neutral wording and disabled buttons. playTesting: set to https://play.google.com/apps/testing/com.reversesteps.app once A7 has the Play closed test running; testflight: the public TestFlight link. quota: guest = teardowns without an account per installation (quota_config.guest_projects; 0 while sign-in is required), total = free teardowns per account including the guest one (quota_config.free_projects_total). The texts are written for guest = 1 (\"your first teardown\"); change them if guest changes.",
   "baseUrl": "https://32penkin.github.io/reverse-steps-site",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-21",
   "contactEmail": "penkin.yauhen@gmail.com",
   "developer": "Yauhen Penkin",
   "developerCountry": {
@@ -21,6 +21,7 @@
     "appStoreProviderToken": null
   },
   "quota": {
+    "guest": 1,
     "total": 5
   },
   "aiProvider": "Google (Gemini API)",
